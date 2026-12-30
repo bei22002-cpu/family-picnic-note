@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<!-- Copyright (c) 2026 John Beimfohr. All rights reserved. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family picnic message in four languages (machine drafts)</title>
+<style>
+  :root { --bg:#f4f7fb; --ink:#1b2430; --card:#fff; --line:#d5deea; --accent:#1d4e89; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: "Segoe UI", sans-serif; background: var(--bg); color: var(--ink); }
+  header, main { width: min(1080px, calc(100% - 28px)); margin: 0 auto; }
+  header { padding: 14px 0 4px; }
+  h1 { margin:0; font-size: clamp(1.7rem, 4vw, 2.5rem); }
+  nav { display:flex; gap:8px; flex-wrap:wrap; margin: 10px 0; }
+  nav button { border:1px solid var(--line); background:#fff; border-radius: 999px; padding: 7px 12px; font: inherit; cursor:pointer; }
+  nav button.on { background: var(--accent); color:#fff; }
+  section { display:none; background: var(--card); border:1px solid var(--line); border-radius: 16px; padding: 12px; margin-bottom: 16px; }
+  h2 { margin: 8px 0 6px; }
+  .msg p { margin: 6px 0; }
+  section.on { display:block; }
+  .msg { background:#f7fafc; border-left: 4px solid var(--accent); padding: 12px 14px; }
+  table { width:100%; border-collapse: collapse; font-size: 0.94rem; }
+  th, td { border-bottom:1px solid var(--line); text-align:left; padding: 7px 6px; vertical-align: top; }
+  pre { white-space: pre-wrap; background:#eef3f9; padding: 12px; border-radius: 10px; }
+  .flag { color:#8a3b12; }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Family picnic note in four languages (machine drafts)</h1>
+    <p>Fictional school message for Northbridge Community School. No real names or contact details. Phone number 555-0148 is invented.</p>
+    <nav id="nav">
+      <button class="on" data-tab="source" type="button">Source</button>
+      <button data-tab="trans" type="button">Translations</button>
+      <button data-tab="verify" type="button">Verification</button>
+      <button data-tab="assist" type="button">Assistant</button>
+    </nav>
+  </header>
+  <main>
+    <section id="source" class="on">
+      <h2>Plain-language source</h2>
+      <p>Purpose: invite families to a picnic and tell them how to reply. Audience: families of students at a fictional school. Action: sign and return the picnic form. Deadline: Friday, April 10. Contact: front office, 555-0148.</p>
+      <div class="msg">
+        <p><strong>Northbridge Community School family picnic</strong></p>
+        <p>Please come to the family picnic on Saturday, April 18, from 4:00 p.m. to 6:00 p.m. We will meet in the school courtyard.</p>
+        <p>Please sign the picnic form and return it to the front office by Friday, April 10.</p>
+        <p>You do not need to bring food. If you have a question, call the front office at 555-0148.</p>
+      </div>
+      <h3>Protected items</h3>
+      <ul>
+        <li>Northbridge Community School</li>
+        <li>Saturday, April 18</li>
+        <li>4:00 p.m. to 6:00 p.m.</li>
+        <li>school courtyard</li>
+        <li>Friday, April 10</li>
+        <li>front office</li>
+        <li>555-0148</li>
+        <li>picnic form</li>
+      </ul>
+    </section>
+
+    <section id="trans">
+      <h2>Spanish</h2>
+      <p><em>Machine draft, not reviewed by a person.</em></p>
+      <div class="msg" lang="es">
+        <p><strong>Picnic familiar de Northbridge Community School</strong></p>
+        <p>Por favor, vengan al picnic familiar el sábado 18 de abril, de 4:00 p. m. a 6:00 p. m. Nos reuniremos en el patio de la escuela.</p>
+        <p>Por favor, firmen el formulario del picnic y devuélvanlo a la oficina principal antes del viernes 10 de abril.</p>
+        <p>No necesitan traer comida. Si tienen una pregunta, llamen a la oficina principal al <bdi dir="ltr">555-0148</bdi>.</p>
+      </div>
+      <h2>Vietnamese</h2>
+      <p><em>Machine draft, not reviewed by a person.</em></p>
+      <div class="msg" lang="vi">
+        <p><strong>Buổi picnic gia đình của Northbridge Community School</strong></p>
+        <p>Xin mời quý vị đến buổi picnic gia đình vào thứ Bảy, ngày 18 tháng 4, từ 4:00 chiều đến 6:00 chiều. Chúng ta sẽ gặp nhau ở sân trường.</p>
+        <p>Xin hãy ký mẫu đơn picnic và gửi lại văn phòng chính trước thứ Sáu, ngày 10 tháng 4.</p>
+        <p>Quý vị không cần mang thức ăn. Nếu có câu hỏi, xin gọi văn phòng chính theo số <bdi dir="ltr">555-0148</bdi>.</p>
+      </div>
+      <h2>Arabic</h2>
+      <p><em>Machine draft, not reviewed by a person.</em></p>
+      <div class="msg" lang="ar" dir="rtl">
+        <p><strong>نزهة عائلات مدرسة <bdi dir="ltr">Northbridge Community School</bdi></strong></p>
+        <p>يرجى الحضور إلى نزهة العائلات يوم السبت 18 أبريل، من الساعة <bdi dir="ltr">4:00</bdi> مساءً حتى <bdi dir="ltr">6:00</bdi> مساءً. سنلتقي في ساحة المدرسة.</p>
+        <p>يرجى توقيع استمارة النزهة وإعادتها إلى المكتب الرئيسي قبل يوم الجمعة 10 أبريل.</p>
+        <p>لا حاجة لإحضار طعام. إذا كان لديكم سؤال، اتصلوا بالمكتب الرئيسي على الرقم <bdi dir="ltr">555-0148</bdi>.</p>
+      </div>
+    </section>
+
+    <section id="verify">
+      <h2>Verification record</h2>
+      <p><strong>Spanish, Vietnamese and Arabic are machine drafts written by Grok. No human has reviewed them.</strong> The checks and back-checks below are the model checking its own work.</p>
+      <table>
+        <thead><tr><th>Check</th><th>Model self-check</th><th>Drafting choice</th><th>Still needs human review</th></tr></thead>
+        <tbody>
+          <tr><td>Factual</td><td>Dates, times, place, phone, and school name match the source in all three translations.</td><td>Kept the school name in English in every version so families can match it to other school papers.</td><td class="flag">A staff member who reads each language should confirm the date format looks natural.</td></tr>
+          <tr><td>Semantic</td><td>Each version asks families to come, sign the form, return it by April 10, and call with questions. None says food is required.</td><td>The food line says families do not need to bring food.</td><td>A Spanish reader should confirm the food line.</td></tr>
+          <tr><td>Pragmatic</td><td>Tone stays a welcome invitation, not a warning.</td><td>Used “Please” / “Por favor” / “Xin” / “يرجى” and kept short sentences.</td><td class="flag">A community reader should confirm the greeting feels welcoming in each language.</td></tr>
+          <tr><td>Terminological</td><td>“Front office” is rendered as oficina principal, văn phòng chính, and المكتب الرئيسي.</td><td>Did not translate “front office” as a classroom or a government office.</td><td class="flag">The school should confirm the local term families already use for the front office.</td></tr>
+          <tr><td>Functional</td><td>Each version keeps the action, the deadline, and the phone number.</td><td>Put the deadline in its own sentence so it is easy to find.</td><td class="flag">Before sending, a qualified reviewer should read the Arabic and Vietnamese versions. This page is a draft, not a sent message.</td></tr>
+        </tbody>
+      </table>
+      <h3>Back-check of critical lines</h3>
+      <ul>
+        <li>Spanish “antes del viernes 10 de abril” back-checks as “before Friday, April 10.”</li>
+        <li>Vietnamese “trước thứ Sáu, ngày 10 tháng 4” back-checks as “before Friday, April 10.”</li>
+        <li>Arabic “قبل يوم الجمعة 10 أبريل” back-checks as “before Friday, April 10.”</li>
+        <li>All three keep 555-0148 unchanged.</li>
+      </ul>
+    </section>
+
+    <section id="assist">
+      <h2>Reusable assistant instructions</h2>
+      <pre>You help me write clear family messages. Use only fictional or de-identified content. Never add real names, phone numbers, or contact details.
+
+1. Ask for the audience, purpose, action, deadline, and contact path.
+2. Rewrite the source in plain language: short sentences, concrete verbs, and a clear next step.
+3. List protected items that must stay exact: names, dates, times, places, phone numbers, and form names.
+4. Translate into the languages I name. Keep tone, meaning, and protected items. Do not add requirements.
+5. Back-check the deadline, the action, and the contact line. Flag anything that still needs a qualified human reviewer.
+
+If a message has legal, medical, safety, or eligibility consequences, say it needs human review before sending. Do not claim a translation is final.</pre>
+    </section>
+  </main>
+<script>
+  document.getElementById("nav").onclick = (e) => {
+    const btn = e.target.closest("button");
+    if (!btn) return;
+    document.querySelectorAll("nav button").forEach(b => b.classList.toggle("on", b === btn));
+    document.querySelectorAll("main section").forEach(s => s.classList.toggle("on", s.id === btn.dataset.tab));
+  };
+</script>
+</body>
+</html>
